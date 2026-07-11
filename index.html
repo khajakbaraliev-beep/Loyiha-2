@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashil Bozor — Onlayn Do'kon</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #F0F4EA;
+            color: #1B2A1F;
+        }
+
+        .font-display {
+            font-family: 'Fraunces', serif;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        #menu-toggle:checked~#mobile-menu {
+            max-height: 300px;
+            opacity: 1;
+        }
+
+        #menu-toggle:checked~label #icon-open {
+            display: none;
+        }
+
+        #menu-toggle:checked~label #icon-close {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header class="sticky top-0 z-50 bg-[#F0F4EA]/90 backdrop-blur border-b border-[#1E3A2B]/10">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="flex items-center justify-between h-16">
+                <div class="font-display text-xl font-semibold text-[#1E3A2B]">Yashil <span
+                        class="text-[#C9971E]">Bozor</span></div>
+
+                <ul class="hidden md:flex gap-8 text-sm font-medium">
+                    <li><a href="#" class="hover:text-[#C9971E] transition-colors">Mahsulotlar</a></li>
+                    <li><a href="./description.html" class="hover:text-[#C9971E] transition-colors">Biz haqimizda</a>
+                    </li>
+                    <li><a href="obunalar.html" class="hover:text-[#C9971E] transition-colors">Obunalar</a></li>
+                    <li><a href="#" class="hover:text-[#C9971E] transition-colors">Yetkazib berish</a></li>
+                    <li><a href="#" class="hover:text-[#C9971E] transition-colors">Aloqa</a></li>
+                </ul>
+
+                <div class="hidden md:block">
+                    <a href="./register.html"
+                        class="font-mono text-xs px-4 py-2 rounded-full bg-[#1E3A2B] text-white hover:bg-[#4A6B4D] transition-colors">Kirish</a>
+                </div>
+
+
+                <input type="checkbox" id="menu-toggle" class="hidden peer">
+                <label for="menu-toggle" class="md:hidden cursor-pointer p-2">
+                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </label>
+            </div>
+
+            <ul id="mobile-menu"
+                class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 flex flex-col gap-1 pb-4 text-sm font-medium">
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Mahsulotlar</a></li>
+                <li><a href="description.html" class="block py-2 hover:text-[#C9971E]">Biz haqimizda</a></li>
+                <li><a href="obunalar.html" class="hover:text-[#C9971E] transition-colors">Obunalar</a></li>
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Yetkazib berish</a></li>
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Aloqa</a></li>
+
+            </ul>
+            <a href="register.html"
+                class="bg-leaf-600 hover:bg-leaf-700 text-white text-sm font-medium px-5 py-2.5 rounded-lg">
+                Ro'yxatdan o'tish
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="max-w-6xl mx-auto px-5 pt-16 pb-20 md:pt-24 md:pb-28">
+        <div class="max-w-2xl">
+            <span class="font-mono text-xs tracking-widest text-[#C9971E] uppercase">Har kuni tong saharda
+                terilgan</span>
+            <h1 class="font-display text-4xl md:text-6xl font-semibold leading-tight mt-4 text-[#1E3A2B]">
+                Hammasi dladan keladi
+            </h1>
+            <p class="mt-6 text-[#1B2A1F]/70 text-lg leading-relaxed">
+                Bo'yoq, konservant yo'q — faqat bugun terilgan sabzavot va mevalar. Toshkent bo'ylab 2 soat ichida
+                yetkazib beramiz.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+                <a href="#products"
+                    class="px-6 py-3 rounded-full bg-[#1E3A2B] text-white font-medium hover:bg-[#4A6B4D] transition-colors">Mahsulotlarni
+                    ko'rish</a>
+                <a href="#"
+                    class="px-6 py-3 rounded-full border border-[#1E3A2B]/20 font-medium hover:border-[#1E3A2B] transition-colors">Qanday
+                    ishlaydi?</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="max-w-6xl mx-auto px-5 pb-6">
+        <div class="flex gap-3 overflow-x-auto pb-2">
+            <span class="shrink-0 px-4 py-2 rounded-full bg-[#1E3A2B] text-white text-sm font-medium">Barchasi</span>
+            <span class="shrink-0 px-4 py-2 rounded-full bg-white border border-[#1E3A2B]/10 text-sm font-medium">🥬
+                Sabzavot</span>
+            <span class="shrink-0 px-4 py-2 rounded-full bg-white border border-[#1E3A2B]/10 text-sm font-medium">🍎
+                Meva</span>
+            <span class="shrink-0 px-4 py-2 rounded-full bg-white border border-[#1E3A2B]/10 text-sm font-medium">🌿
+                Ko'katlar</span>
+            <span class="shrink-0 px-4 py-2 rounded-full bg-white border border-[#1E3A2B]/10 text-sm font-medium">🥚
+                Fermer mahsulotlari</span>
+        </div>
+    </section>
+
+
+    <main id="products" class="max-w-6xl mx-auto px-5 py-10">
+        <div class="flex items-end justify-between mb-8">
+            <h2 class="font-display text-3xl font-semibold text-[#1E3A2B]">Bugungi hosil</h2>
+            <span class="font-mono text-xs text-[#1B2A1F]/50">8 TA MAHSULOT</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#EAF0DE] to-[#DCE8CC] text-5xl">
+                    <img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/444/322/092/819/171/3/100033207525b0.jpg"
+                        class="h-50 w-70" alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">09/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Sabzi</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (124)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Farg'ona vodiysidan, 1 kg qadoqda.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">12 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#FBEEE0] to-[#F5DCC0] text-5xl">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">08/07</span>
+                    <img src="https://avatars.mds.yandex.net/i?id=2bcdf9421cd5624ef70717da35f78d8ff6641989-5213143-images-thumbs&n=13"
+                        alt="F">
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Pomidor</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (98)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Issiqxonada yetishtirilgan, 1 kg.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">18 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#EAF0DE] to-[#DCE8CC] text-5xl">
+                    <img class="h-40 w-70"
+                        src="https://avatars.mds.yandex.net/i?id=0f65f09ae094a524c15a16b2f4f5a129d0e648a2-4443391-images-thumbs&n=13"
+                        alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">09/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Kartoshka</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐ (210)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Samarqand navi, 1 kg qadoqda.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">6 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#F0E8D8] to-[#E5D6B8] text-5xl">
+                    <img class="h-20"
+                        src="https://png.pngtree.com/png-vector/20240925/ourmid/pngtree-fresh-eggplant-vegetables-png-image_13901569.png"
+                        alt="">
+                    <span
+                        class="absolute top-2 left-2 font-2xl text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">07/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Baqlajon</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (67)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Mahalliy fermer xo'jaligidan, 1 kg.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">14 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#FDECEC] to-[#F8D3D3] text-5xl">
+                    <img class="h-40 w-70"
+                        src="https://i.pinimg.com/originals/75/71/3a/75713a8051e0a592fcbd22bbbe26db40.jpg?nii=t" alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">06/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Olma</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (189)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Namangan bog'laridan, 1 kg qadoqda.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">15 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#FFF6DE] to-[#FBE9B8] text-5xl">
+                    <img src="https://i.ytimg.com/vi/J79bTSKca0k/maxresdefault.jpg" alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">08/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Makkajo'xori</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐ (54)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">Shirin nav, 1 dona.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">4 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#EAF0DE] to-[#DCE8CC] text-5xl">
+                    <img src="https://uzsmart.uz/savol-javob/img/karamning-foydali-jihatlari.jpg" alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">09/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Karam</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (76)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">1 dona, o'rtacha 1.5 kg.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">5 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="group bg-white rounded-2xl border border-[#1E3A2B]/8 overflow-hidden hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+                <div
+                    class="relative h-36 flex items-center justify-center bg-gradient-to-br from-[#FFF6DE] to-[#FBE9B8] text-5xl">
+                    <img src="https://avatars.mds.yandex.net/i?id=d1890f8ee37fe2f3dac44f46f31800361fd30653-5904474-images-thumbs&n=13"
+                        alt="">
+                    <span
+                        class="absolute top-2 left-2 font-mono text-[10px] px-2 py-1 rounded-full bg-white/90 border border-[#1E3A2B]/10 -rotate-6">09/07</span>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-medium text-sm">Fermer tuxumi</h3>
+                    <p class="text-xs text-[#1B2A1F]/50 mt-0.5">⭐⭐⭐⭐⭐ (301)</p>
+                    <details class="mt-2 text-xs text-[#1B2A1F]/60">
+                        <summary class="cursor-pointer hover:text-[#1E3A2B]">Tafsilotlar</summary>
+                        <p class="mt-1">10 dona qadoqda, erkin boqilgan tovuq.</p>
+                    </details>
+                    <div class="flex items-center justify-between mt-3">
+                        <span class="font-mono font-semibold text-[#1E3A2B]">22 000 so'm</span>
+                        <span
+                            class="text-xs px-3 py-1.5 rounded-full bg-[#1E3A2B]/5 group-hover:bg-[#1E3A2B] group-hover:text-white transition-colors cursor-pointer">+
+                            Qo'shish</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <section class="max-w-6xl mx-auto px-5 pt-16 pb-20 md:pt-24 md:pb-28" id="telefon">
+            <div class="max-w-2xl">
+                <span class="font-mono text-xs tracking-widest text-[#C9971E] uppercase">Har kuni tong saharda
+                    terilgan</span>
+                <h1 class="font-display text-4xl md:text-6xl font-semibold leading-tight mt-4 text-[#1E3A2B]">
+                    Eng yangi Telefonlar Bo'limi.
+                </h1>
+                <p class="mt-6 text-[#1B2A1F]/70 text-lg leading-relaxed">
+                    Dunyodagi eng yangi Telefonlar va <br>
+                    Suniy intelekga obunalar bo'limi.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="#mobile"
+                        class="px-6 py-3 rounded-full bg-[#1E3A2B] text-white font-medium hover:bg-[#4A6B4D] transition-colors">Mahsulotlarni
+                        ko'rish</a>
+                    <a href="#telefon"
+                        class="px-6 py-3 rounded-full border border-[#1E3A2B]/20 font-medium hover:border-[#1E3A2B] transition-colors">Qanday
+                        ishlaydi?</a>
+                </div>
+            </div>
+        </section>
+        <section class="bg-gray-50 py-12 px-4 sm:px-6 lg:px-8" id="mobile">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8">
+                    <div>
+                        <h2 class="text-3xl font-extrabold text-gray-900 tracking-tight">Yangi smartfonlar</h2>
+                        <p class="mt-2 text-sm text-gray-500">Eng so'nggi va ommabop texnologiyalar faqat bizda.</p>
+                    </div>
+                    <a href="#"
+                        class="mt-4 md:mt-0 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-500 transition-colors">
+                        Barchasini ko'rish
+                        <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                    <div
+                        class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden group hover:shadow-md transition-shadow duration-300 flex flex-col">
+                        <div class="relative bg-gray-100 pt-[100%] overflow-hidden">
+                            <span
+                                class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2.5 py-1 rounded-full z-10">-10%</span>
+                            <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=500&q=80"
+                                alt="iPhone 15 Pro"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-xs font-medium text-gray-400 uppercase tracking-wider">Apple</span>
+                            <h3
+                                class="mt-1 text-lg font-bold text-gray-900 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                                iPhone 15 Pro max</h3>
+                            <div class="mt-3 flex items-baseline gap-2">
+                                <span class="text-xl font-extrabold text-gray-950">14 500 000 so'm</span>
+                                <span class="text-sm text-gray-400 line-through">16 000 000 so'm</span>
+                            </div>
+                            <button
+                                class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-xl transition-colors flex items-center justify-center gap-2 text-sm mt-auto">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z">
+                                    </path>
+                                </svg>
+                                Savatga qo'shish
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden group hover:shadow-md transition-shadow duration-300 flex flex-col">
+                        <div class="relative bg-gray-100 pt-[100%] overflow-hidden">
+                            <img src="https://th.bing.com/th/id/OIF.SBf8xrWvsIWwIBW9ALviQA?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                alt="Samsung Galaxy S24"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-xs font-medium text-gray-400 uppercase tracking-wider">Samsung</span>
+                            <h3
+                                class="mt-1 text-lg font-bold text-gray-900 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                                Samsung Galaxy S24 Ultra</h3>
+                            <div class="mt-3 flex items-baseline gap-2">
+                                <span class="text-xl font-extrabold text-gray-950">13 200 000 so'm</span>
+                            </div>
+                            <button
+                                class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-xl transition-colors flex items-center justify-center gap-2 text-sm mt-auto">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z">
+                                    </path>
+                                </svg>
+                                Savatga qo'shish
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden group hover:shadow-md transition-shadow duration-300 flex flex-col">
+                        <div class="relative bg-gray-100 pt-[100%] overflow-hidden">
+                            <span
+                                class="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-full z-10">YANGI</span>
+                            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=500&q=80"
+                                alt="Xiaomi Redmi Note 13"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-xs font-medium text-gray-400 uppercase tracking-wider">Xiaomi</span>
+                            <h3
+                                class="mt-1 text-lg font-bold text-gray-900 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                                Redmi Note 13 Pro</h3>
+                            <div class="mt-3 flex items-baseline gap-2">
+                                <span class="text-xl font-extrabold text-gray-950">3 800 000 so'm</span>
+                            </div>
+                            <button
+                                class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-xl transition-colors flex items-center justify-center gap-2 text-sm mt-auto">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z">
+                                    </path>
+                                </svg>
+                                Savatga qo'shish
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden group hover:shadow-md transition-shadow duration-300 flex flex-col">
+                        <div class="relative bg-gray-100 pt-[100%] overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=80"
+                                alt="Google Pixel 8"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-xs font-medium text-gray-400 uppercase tracking-wider">Google</span>
+                            <h3
+                                class="mt-1 text-lg font-bold text-gray-900 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                                Google Pixel 8 Pro</h3>
+                            <div class="mt-3 flex items-baseline gap-2">
+                                <span class="text-xl font-extrabold text-gray-950">9 100 000 so'm</span>
+                            </div>
+                            <button
+                                class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-xl transition-colors flex items-center justify-center gap-2 text-sm mt-auto">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z">
+                                    </path>
+                                </svg>
+                                Savatga qo'shish
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="bg-[#1E3A2B] text-white mt-16">
+        <div class="max-w-6xl mx-auto px-5 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="font-display text-xl font-semibold">Yashil Bozor</div>
+                <p class="text-white/60 text-sm mt-3 leading-relaxed">Toshkent bo'ylab har kuni tong saharda terilgan
+                    sabzavot va mevalarni yetkazib beramiz va telefonlarni.</p>
+            </div>
+            <div>
+                <h4 class="font-mono text-xs uppercase tracking-widest text-white/50 mb-3">Aloqa</h4>
+                <p class="text-sm text-white/70">+998 20 008 35 00</p>
+                <p class="text-sm text-white/70 mt-1">Toshkent, Chilonzor tumani</p>
+            </div>
+            <div>
+                <h4 class="font-mono text-xs uppercase tracking-widest text-white/50 mb-3">Ijtimoiy tarmoqlar</h4>
+                <div class="flex gap-3">
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">IG</span>
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">TG</span>
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">FB</span>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/10 py-5 text-center text-xs text-white/40">
+            &copy; 2026 Yashil Bozor. Barcha huquqlar himoyalangan.
+        </div>
+    </footer>
+
+</body>
+
+</html>

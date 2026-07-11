@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obunalar — Yashil Bozor</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          leaf: {
+            50: '#f2f8ef',
+            100: '#e2f0da',
+            400: '#6bab4a',
+            500: '#4c8c34',
+            600: '#3c7128',
+            700: '#2f5920',
+          },
+          husk: '#f6f1e4',
+        },
+        fontFamily: {
+          display: ['Georgia', 'serif'],
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-husk min-h-screen">
+
+  <!-- Navbar -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="inline-flex items-center gap-2">
+        <span class="w-9 h-9 rounded-full bg-leaf-500 flex items-center justify-center text-lg">🥬</span>
+        <span class="font-display text-xl text-leaf-700">Yashil Bozor</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-gray-600 font-medium">
+        <a href="index.html" class="hover:text-leaf-600">Bosh sahifa</a>
+        <a href="#" class="hover:text-leaf-600">Mahsulotlar</a>
+        <a href="obunalar.html" class="text-leaf-600">Obunalar</a>
+        <a href="./description.html" class="hover:text-leaf-600">Biz haqimizda</a>
+      </nav>
+      <a href="register.html" class="bg-leaf-600 hover:bg-leaf-700 text-white text-sm font-medium px-5 py-2.5 rounded-lg">
+        Ro'yxatdan o'tish
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-leaf-700 text-husk">
+    <div class="max-w-4xl mx-auto px-6 py-16 text-center">
+      <p class="uppercase tracking-widest text-leaf-100/70 text-xs mb-4">Har hafta yangi savat</p>
+      <h1 class="font-display text-4xl lg:text-5xl leading-tight mb-5">
+        Obuna bo'ling — bozorga chiqishni unuting
+      </h1>
+      <p class="text-leaf-100/80 max-w-xl mx-auto leading-relaxed">
+        Har hafta yoki har oy, tanlagan mahsulotlaringiz avtomatik ravishda tayyorlanadi va eshigingizga yetkazib beriladi. Istagan vaqtda bekor qilishingiz mumkin.
+      </p>
+    </div>
+  </section>
+
+  <!-- Obuna rejalari -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Oddiy reja -->
+      <div class="bg-white rounded-2xl border border-gray-200 p-8 flex flex-col">
+        <span class="text-3xl mb-4">🥕</span>
+        <h3 class="font-display text-2xl text-leaf-700 mb-2">Kichik savat</h3>
+        <p class="text-gray-500 text-sm mb-6">Yolg'iz yoki er-xotin uchun yetarli</p>
+        <div class="mb-6">
+          <span class="text-4xl font-display text-leaf-700">89 000</span>
+          <span class="text-gray-500"> so'm / hafta</span>
+        </div>
+        <ul class="space-y-3 text-gray-600 text-sm mb-8 flex-1">
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> 5-6 turdagi sabzavot va meva</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> Haftalik yetkazib berish</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> Istalgan vaqtda bekor qilish</li>
+        </ul>
+        <button class="w-full border-2 border-leaf-600 text-leaf-600 hover:bg-leaf-50 font-medium py-3 rounded-lg transition-colors">
+          Tanlash
+        </button>
+      </div>
+
+      <!-- Ommabop reja -->
+      <div class="bg-leaf-700 text-husk rounded-2xl p-8 flex flex-col relative shadow-lg shadow-leaf-700/20 scale-105">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-leaf-400 text-leaf-700 text-xs font-bold px-4 py-1 rounded-full">
+          Eng ommabop
+        </span>
+        <span class="text-3xl mb-4">🥬</span>
+        <h3 class="font-display text-2xl mb-2">Oilaviy savat</h3>
+        <p class="text-leaf-100/70 text-sm mb-6">3-4 kishilik oila uchun</p>
+        <div class="mb-6">
+          <span class="text-4xl font-display">159 000</span>
+          <span class="text-leaf-100/70"> so'm / hafta</span>
+        </div>
+        <ul class="space-y-3 text-leaf-100/90 text-sm mb-8 flex-1">
+          <li class="flex items-center gap-2"><span class="text-leaf-400">✓</span> 10-12 turdagi sabzavot va meva</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-400">✓</span> Haftalik yetkazib berish</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-400">✓</span> 1 ta bepul mavsumiy sovg'a</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-400">✓</span> Istalgan vaqtda bekor qilish</li>
+        </ul>
+        <button class="w-full bg-leaf-400 hover:bg-leaf-100 text-leaf-700 font-medium py-3 rounded-lg transition-colors">
+          Tanlash
+        </button>
+      </div>
+
+      <!-- Katta reja -->
+      <div class="bg-white rounded-2xl border border-gray-200 p-8 flex flex-col">
+        <span class="text-3xl mb-4">🍎</span>
+        <h3 class="font-display text-2xl text-leaf-700 mb-2">Katta savat</h3>
+        <p class="text-gray-500 text-sm mb-6">Katta oila yoki mehmon kutish uchun</p>
+        <div class="mb-6">
+          <span class="text-4xl font-display text-leaf-700">239 000</span>
+          <span class="text-gray-500"> so'm / hafta</span>
+        </div>
+        <ul class="space-y-3 text-gray-600 text-sm mb-8 flex-1">
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> 15-18 turdagi sabzavot va meva</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> Haftalik yetkazib berish</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> Sut mahsulotlari qo'shimchasi</li>
+          <li class="flex items-center gap-2"><span class="text-leaf-500">✓</span> Istalgan vaqtda bekor qilish</li>
+        </ul>
+        <button class="w-full border-2 border-leaf-600 text-leaf-600 hover:bg-leaf-50 font-medium py-3 rounded-lg transition-colors">
+          Tanlash
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Qanday ishlaydi -->
+  <section class="bg-white border-t border-gray-200">
+    <div class="max-w-5xl mx-auto px-6 py-16">
+      <h2 class="font-display text-3xl text-leaf-700 text-center mb-12">Qanday ishlaydi</h2>
+      <div class="grid md:grid-cols-3 gap-10 text-center">
+        <div>
+          <div class="w-14 h-14 mx-auto rounded-full bg-leaf-100 flex items-center justify-center text-2xl mb-4">1</div>
+          <h4 class="font-medium text-gray-800 mb-2">Rejani tanlang</h4>
+          <p class="text-gray-500 text-sm">Oilangiz hajmiga mos savat turini tanlang</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 mx-auto rounded-full bg-leaf-100 flex items-center justify-center text-2xl mb-4">2</div>
+          <h4 class="font-medium text-gray-800 mb-2">Manzilni kiriting</h4>
+          <p class="text-gray-500 text-sm">Yetkazib berish kuni va manzilni belgilang</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 mx-auto rounded-full bg-leaf-100 flex items-center justify-center text-2xl mb-4">3</div>
+          <h4 class="font-medium text-gray-800 mb-2">Yangi mahsulot oling</h4>
+          <p class="text-gray-500 text-sm">Har hafta yangi savat eshigingizga yetib keladi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-leaf-700 text-leaf-100/70 text-sm">
+    <div class="max-w-6xl mx-auto px-6 py-8 text-center">
+      © 2026 Yashil Bozor. Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+</body>
+</html>

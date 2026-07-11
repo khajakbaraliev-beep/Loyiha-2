@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashil Bozor — Onlayn Do'kon</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="[font-family:'Inter',sans-serif] bg-[#F0F4EA] text-[#1B2A1F]">
+
+
+
+
+    <header class="sticky top-0 z-50 bg-[#F0F4EA]/90 backdrop-blur border-b border-[#1E3A2B]/10">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="flex items-center justify-between h-16">
+                <div class="font-display text-xl font-semibold text-[#1E3A2B]">Yashil <span
+                        class="text-[#C9971E]">Bozor</span></div>
+
+                <ul class="hidden md:flex gap-8 text-sm font-medium">
+                    <li><a href="./index.html" class="hover:text-[#C9971E] transition-colors">Mahsulotlar</a></li>
+                    <li><a href="./description.html" class="hover:text-[#C9971E] transition-colors">Biz haqimizda</a></li>
+                    <li><a href="obunalar.html" class="hover:text-[#C9971E] transition-colors">Obunalar</a></li>
+                    <li><a href="#" class="hover:text-[#C9971E] transition-colors">Yetkazib berish</a></li>
+                    <li><a href="#" class="hover:text-[#C9971E] transition-colors">Aloqa</a></li>
+                </ul>
+
+                <div class="hidden md:block">
+                    <a href="./register.html"
+                        class="font-mono text-xs px-4 py-2 rounded-full bg-[#1E3A2B] text-white hover:bg-[#4A6B4D] transition-colors">Kirish</a>
+                </div>
+
+
+                <input type="checkbox" id="menu-toggle" class="hidden peer">
+                <label for="menu-toggle" class="md:hidden cursor-pointer p-2">
+                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </label>
+            </div>
+
+            <ul id="mobile-menu"
+                class="md:hidden max-h-0 opacity-0 overflow-hidden transition-all duration-300 flex flex-col gap-1 pb-4 text-sm font-medium">
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Mahsulotlar</a></li>
+                <li><a href="description.html" class="block py-2 hover:text-[#C9971E]">Biz haqimizda</a></li>
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Yetkazib berish</a></li>
+                <li><a href="#" class="block py-2 hover:text-[#C9971E]">Aloqa</a></li>
+                <li><a href="#products"
+                        class="font-mono text-xs mt-2 inline-block px-4 py-2 rounded-full bg-[#1E3A2B] text-white w-fit">
+                        Kirish</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- BIZ HAQIMIZDA -->
+    <section id="about" class="bg-white border-y border-[#1E3A2B]/8">
+        <div class="max-w-6xl mx-auto px-5 py-16 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span
+                    class="[font-family:'JetBrains_Mono',monospace] text-xs tracking-widest text-[#C9971E] uppercase">Biz
+                    haqimizda</span>
+                <h2
+                    class="[font-family:'Fraunces',serif] text-3xl md:text-4xl font-semibold leading-tight mt-4 text-[#1E3A2B]">
+                    Fermerdan sizgacha — vositachisiz.
+                </h2>
+                <p class="mt-5 text-[#1B2A1F]/70 leading-relaxed">
+                    Yashil Bozor 2021-yilda kichik bir g'oyadan boshlandi: Toshkent aholisi eng yangi, tabiiy va
+                    arzon sabzavot-mevalarni to'g'ridan-to'g'ri fermerlardan olsin. Bugun biz O'zbekistonning turli
+                    hududlaridagi 40 dan ortiq fermer xo'jaligi bilan ishlaymiz va har kuni ming'lab uy xo'jaliklariga
+                    tozalik va sifatni yetkazib beramiz.
+                </p>
+                <div class="grid grid-cols-3 gap-6 mt-8">
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">40+</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Fermer xo'jaligi</p>
+                    </div>
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">12k</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Mamnun mijoz</p>
+                    </div>
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">2 soat</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Yetkazish vaqti</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#EAF0DE] to-[#DCE8CC] h-40 flex items-center justify-center text-5xl">
+                    🌾</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FBEEE0] to-[#F5DCC0] h-40 flex items-center justify-center text-5xl mt-6">
+                    🚚</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FDECEC] to-[#F8D3D3] h-40 flex items-center justify-center text-5xl">
+                    🧺</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FFF6DE] to-[#FBE9B8] h-40 flex items-center justify-center text-5xl mt-6">
+                    👨‍🌾</div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="bg-white border-y border-[#1E3A2B]/8">
+        <div class="max-w-6xl mx-auto px-5 py-16 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span
+                    class="[font-family:'JetBrains_Mono',monospace] text-xs tracking-widest text-[#C9971E] uppercase">Biz
+                    haqimizda</span>
+                <h2
+                    class="[font-family:'Fraunces',serif] text-3xl md:text-4xl font-semibold leading-tight mt-4 text-[#1E3A2B]">
+                    Dunyodagi eng yangi - Telefonlar
+                </h2>
+                <p class="mt-5 text-[#1B2A1F]/70 leading-relaxed">
+                    Elektronika va mayda chudalar bor masalan ilovalar tez kunda chiqadi
+                    Suniy intelekga obunalar ham mavjud
+                    shunga oxshash narsalar ham bor
+                </p>
+                <div class="grid grid-cols-3 gap-6 mt-8">
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">40+</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Fermer xo'jaligi</p>
+                    </div>
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">12k</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Mamnun mijoz</p>
+                    </div>
+                    <div>
+                        <div class="[font-family:'Fraunces',serif] text-3xl font-semibold text-[#1E3A2B]">2 soat</div>
+                        <p class="text-xs text-[#1B2A1F]/50 mt-1">Yetkazish vaqti</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#EAF0DE] to-[#DCE8CC] h-40 flex items-center justify-center text-5xl">
+                    📱</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FBEEE0] to-[#F5DCC0] h-40 flex items-center justify-center text-5xl mt-6">
+                    📞</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FDECEC] to-[#F8D3D3] h-40 flex items-center justify-center text-5xl">
+                    📲</div>
+                <div
+                    class="rounded-2xl bg-gradient-to-br from-[#FFF6DE] to-[#FBE9B8] h-40 flex items-center justify-center text-5xl mt-6">
+                    ☎️</div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- MIJOZLAR SHARHLARI -->
+    <section class="max-w-6xl mx-auto px-5 py-16 md:py-20">
+        <div class="text-center max-w-xl mx-auto mb-12">
+            <span
+                class="[font-family:'JetBrains_Mono',monospace] text-xs tracking-widest text-[#C9971E] uppercase">Fikrlar</span>
+            <h2 class="[font-family:'Fraunces',serif] text-3xl md:text-4xl font-semibold mt-4 text-[#1E3A2B]">
+                Mijozlarimiz nima deydi</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-[#1E3A2B]/8 p-6">
+                <p class="text-sm text-[#C9971E]">⭐⭐⭐⭐⭐</p>
+                <p class="mt-4 text-[#1B2A1F]/70 text-sm leading-relaxed">
+                    Sabzavotlar doim yangi va tozalik ajoyib. Ertalab buyurtma berdim, tushgacha yetib keldi.
+                </p>
+                <div class="flex items-center gap-3 mt-5">
+                    <div
+                        class="w-10 h-10 rounded-full bg-[#1E3A2B]/10 flex items-center justify-center [font-family:'Fraunces',serif] text-[#1E3A2B] font-semibold">
+                        D</div>
+                    <div>
+                        <p class="text-sm font-medium">Dilnoza R.</p>
+                        <p class="text-xs text-[#1B2A1F]/50">Chilonzor, Toshkent</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-[#1E3A2B]/8 p-6">
+                <p class="text-sm text-[#C9971E]">⭐⭐⭐⭐⭐</p>
+                <p class="mt-4 text-[#1B2A1F]/70 text-sm leading-relaxed">
+                    Narxlar bozordagidan arzon emas, lekin sifat va qulaylik shunga arziydi. Har hafta buyurtma beraman.
+                </p>
+                <div class="flex items-center gap-3 mt-5">
+                    <div
+                        class="w-10 h-10 rounded-full bg-[#1E3A2B]/10 flex items-center justify-center [font-family:'Fraunces',serif] text-[#1E3A2B] font-semibold">
+                        J</div>
+                    <div>
+                        <p class="text-sm font-medium">Jasur T.</p>
+                        <p class="text-xs text-[#1B2A1F]/50">Yunusobod, Toshkent</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-[#1E3A2B]/8 p-6">
+                <p class="text-sm text-[#C9971E]">⭐⭐⭐⭐⭐</p>
+                <p class="mt-4 text-[#1B2A1F]/70 text-sm leading-relaxed">
+                    Fermer tuxumlari va ko'katlar juda mazali. Bolalarim endi faqat shu yerdan olishimni so'rashadi.
+                </p>
+                <div class="flex items-center gap-3 mt-5">
+                    <div
+                        class="w-10 h-10 rounded-full bg-[#1E3A2B]/10 flex items-center justify-center [font-family:'Fraunces',serif] text-[#1E3A2B] font-semibold">
+                        M</div>
+                    <div>
+                        <p class="text-sm font-medium">Malika S.</p>
+                        <p class="text-xs text-[#1B2A1F]/50">Mirzo Ulug'bek, Toshkent</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA FORMASI -->
+    <section id="contact" class="bg-[#1E3A2B]">
+        <div class="max-w-6xl mx-auto px-5 py-16 md:py-20 grid md:grid-cols-2 gap-12 items-start">
+            <div>
+                <span
+                    class="[font-family:'JetBrains_Mono',monospace] text-xs tracking-widest text-[#C9971E] uppercase">Aloqa</span>
+                <h2
+                    class="[font-family:'Fraunces',serif] text-3xl md:text-4xl font-semibold mt-4 text-white leading-tight">
+                    Savolingiz bormi?<br>Yozib qoldiring.
+                </h2>
+                <p class="mt-5 text-white/60 leading-relaxed">
+                    Buyurtma, yetkazib berish yoki hamkorlik bo'yicha savollaringiz bo'lsa, quyidagi forma orqali
+                    bog'laning — 24 soat ichida javob beramiz.
+                </p>
+                <div class="mt-8 space-y-2 text-sm text-white/70">
+                    <p>📞 +998 90 123 45 67</p>
+                    <p>✉️ info@yashilbozor.uz</p>
+                    <p>📍 Toshkent, Chilonzor tumani</p>
+                    <p>🎫 @Ac_Milan</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 md:p-8">
+                <div class="flex flex-col gap-4">
+                    <div>
+                        <label class="text-xs font-medium text-[#1B2A1F]/60">Ismingiz</label>
+                        <input type="text" placeholder="Ismingizni kiriting"
+                            class="mt-1.5 w-full rounded-xl border border-[#1E3A2B]/15 px-4 py-2.5 text-sm outline-none focus:border-[#1E3A2B] transition-colors">
+                    </div>
+                    <div>
+                        <label class="text-xs font-medium text-[#1B2A1F]/60">Telefon raqam</label>
+                        <input type="tel" placeholder="+998 90 123 45 67"
+                            class="mt-1.5 w-full rounded-xl border border-[#1E3A2B]/15 px-4 py-2.5 text-sm outline-none focus:border-[#1E3A2B] transition-colors">
+                    </div>
+                    <div>
+                        <label class="text-xs font-medium text-[#1B2A1F]/60">Xabar</label>
+                        <textarea rows="4" placeholder="Savolingizni yozing..."
+                            class="mt-1.5 w-full rounded-xl border border-[#1E3A2B]/15 px-4 py-2.5 text-sm outline-none focus:border-[#1E3A2B] transition-colors resize-none"></textarea>
+                    </div>
+                    <button type="button"
+                        class="mt-2 w-full bg-[#1E3A2B] hover:bg-[#4A6B4D] text-white font-medium py-3 rounded-xl transition-colors text-sm">
+                        Yuborish
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#1E3A2B] text-white mt-16">
+        <div class="max-w-6xl mx-auto px-5 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <div class="[font-family:'Fraunces',serif] text-xl font-semibold">Yashil Bozor</div>
+                <p class="text-white/60 text-sm mt-3 leading-relaxed">Toshkent bo'ylab har kuni tong saharda terilgan
+                    sabzavot va mevalarni yetkazib beramiz.</p>
+            </div>
+            <div>
+                <h4
+                    class="[font-family:'JetBrains_Mono',monospace] text-xs uppercase tracking-widest text-white/50 mb-3">
+                    Aloqa</h4>
+                <p class="text-sm text-white/70">+998 90 123 45 67</p>
+                <p class="text-sm text-white/70 mt-1">Toshkent, Chilonzor tumani</p>
+            </div>
+            <div>
+                <h4
+                    class="[font-family:'JetBrains_Mono',monospace] text-xs uppercase tracking-widest text-white/50 mb-3">
+                    Ijtimoiy tarmoqlar</h4>
+                <div class="flex gap-3">
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">IG</span>
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">TG</span>
+                    <span
+                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors cursor-pointer text-sm">FB</span>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/10 py-5 text-center text-xs text-white/40">
+            &copy; 2026 Yashil Bozor. Barcha huquqlar himoyalangan.
+        </div>
+    </footer>
+
+</body>
+
+</html>
